@@ -1,0 +1,5 @@
+                              Welcome to the DigDeeper wiki!
+              This wiki tells you about all the features of Dig Deeper.           
+                                             Have fun!
+
+             ![](https://cloud.githubusercontent.com/assets/11504799/6692639/20ca3c16-ccce-11e4-8c95-ddde59508328.png)
